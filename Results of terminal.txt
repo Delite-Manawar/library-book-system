@@ -1,0 +1,206 @@
+PS C:\Users\MOPW\AppData\Local\Programs\Microsoft VS Code> & 'C:\Users\MOPW\AppData\Local\Programs\Python\Python314\python.exe' 'c:/Users/MOPW/Downloads/library_book_system.py'
+############################################################
+BASE LEVEL
+############################################################
+
+=== Full Collection ===
+978-0743273565  The Great Gatsby               F. Scott Fitzgerald     1925  Classic Fiction   Available
+978-0399590504  Educated                       Tara Westover           2018  Memoir            Available
+978-0441013593  Dune                           Frank Herbert           1965  Science Fiction   Available
+978-0061120084  To Kill a Mockingbird          Harper Lee              1960  Classic Fiction   Available
+978-0062316097  Sapiens                        Yuval Noah Harari       2015  History           Available
+978-0735211292  Atomic Habits                  James Clear             2018  Self-Help         Available
+
+'The Great Gatsby' checked out to Jordan.
+'Educated' checked out to Priya.
+'The Great Gatsby' is already checked out.
+
+'Educated' has been returned and is now available.
+
+=== Sorted by Title ===
+978-0735211292  Atomic Habits                  James Clear             2018  Self-Help         Available
+978-0441013593  Dune                           Frank Herbert           1965  Science Fiction   Available
+978-0399590504  Educated                       Tara Westover           2018  Memoir            Available
+978-0062316097  Sapiens                        Yuval Noah Harari       2015  History           Available
+978-0743273565  The Great Gatsby               F. Scott Fitzgerald     1925  Classic Fiction   Checked out to Jordan
+978-0061120084  To Kill a Mockingbird          Harper Lee              1960  Classic Fiction   Available
+
+=== Available Books ===
+978-0399590504  Educated                       Tara Westover           2018  Memoir            Available
+978-0441013593  Dune                           Frank Herbert           1965  Science Fiction   Available
+978-0061120084  To Kill a Mockingbird          Harper Lee              1960  Classic Fiction   Available
+978-0062316097  Sapiens                        Yuval Noah Harari       2015  History           Available
+978-0735211292  Atomic Habits                  James Clear             2018  Self-Help         Available
+
+############################################################
+INTERMEDIATE LEVEL
+############################################################
+
+=== Polymorphism Demonstration ===
+
+978-0743273565  The Great Gatsby               F. Scott Fitzgerald     1925  Classic Fiction   Available
+  check_out result: True
+  status: Checked out to Test Patron
+
+978-0441013593  Dune                           Frank Herbert           1965  Science Fiction   Available
+  check_out result: True
+  status: Checked out to Test Patron
+
+978-0132350884  Clean Code                     Robert C. Martin        2008  Programming       Digital — available for download
+  [Format: EPUB | 1.2 MB]
+  check_out result: True
+  status: Digital — 1 active download(s)
+
+978-1718502703  Python Crash Course            Eric Matthes            2023  Programming       Digital — available for download
+  [Format: PDF | 8.4 MB]
+  check_out result: True
+  status: Digital — 1 active download(s)
+
+978-0525633754  Becoming                       Michelle Obama          2018  Memoir            Available
+  [Narrator: Michelle Obama | Duration: 19.0 hrs]
+  check_out result: True
+  status: Checked out to Test Patron
+
+978-0062315007  The Alchemist                  Paulo Coelho            1988  Fiction           Available
+  [Narrator: Jeremy Irons | Duration: 4.0 hrs]
+  check_out result: True
+  status: Checked out to Test Patron
+
+978-0226287058  The Chicago Manual of Style    Univ. of Chicago Press  2017  Reference         In-Library Use Only (Edition 17)
+  [Reference — Edition 17 — In-Library Use Only]
+Reference books are for in-library use only and cannot be checked out.
+  check_out result: False
+  status: In-Library Use Only (Edition 17)
+
+978-0198611868  Oxford English Dictionary      Oxford Univ. Press      1989  Reference         In-Library Use Only (Edition 2)
+  [Reference — Edition 2 — In-Library Use Only]
+Reference books are for in-library use only and cannot be checked out.
+  check_out result: False
+  status: In-Library Use Only (Edition 2)
+
+=== Subclass-Specific Methods ===
+Format: EPUB | Size: 1.2 MB | Downloads: 1
+Narrated by Michelle Obama. Listening time: 19.0 hours. (Long listen — plan accordingly!)
+Narrated by Jeremy Irons. Listening time: 4.0 hours.
+
+############################################################
+ADVANCED LEVEL
+############################################################
+Note: 'library.csv' was not found, so no saved catalog was loaded. A new file will be created when you save.
+Started Riverside Public with 9 starter books.
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 1
+
+=== All Books in Riverside Public ===
+978-0743273565  The Great Gatsby               F. Scott Fitzgerald     1925  Classic Fiction   Available
+978-0399590504  Educated                       Tara Westover           2018  Memoir            Available
+978-0441013593  Dune                           Frank Herbert           1965  Science Fiction   Available
+978-0061120084  To Kill a Mockingbird          Harper Lee              1960  Classic Fiction   Available
+978-0062316097  Sapiens                        Yuval Noah Harari       2015  History           Available
+978-0735211292  Atomic Habits                  James Clear             2018  Self-Help         Available
+978-0132350884  Clean Code                     Robert C. Martin        2008  Programming       Digital — available for download
+  [Format: EPUB | 1.2 MB]
+978-0525633754  Becoming                       Michelle Obama          2018  Memoir            Available
+  [Narrator: Michelle Obama | Duration: 19.0 hrs]
+978-0226287058  The Chicago Manual of Style    Univ. of Chicago Press  2017  Reference         In-Library Use Only (Edition 17)
+  [Reference — Edition 17 — In-Library Use Only]
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 2
+Book types: [1] Book  [2] EBook  [3] AudioBook  [4] ReferenceBook
+Choose a type: 3
+ISBN: 978-0234568792
+Title: Wind 
+Author: L Mann
+Year: 2026
+Genre: Drama
+Narrator: K. lone
+Duration in hours: 6
+Added 'Wind' to Riverside Public.
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 3
+ISBN of the book: 978-0399590504
+Patron name: Delite 
+Success: 'Educated' — Checked out to Delite.
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 4
+ISBN of the book: 978-0399590504
+'Educated' has been returned and is now available.
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 5
+Author to search: Yuval Noah Harari
+978-0062316097  Sapiens                        Yuval Noah Harari       2015  History           Available
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 6
+Genre to search: Self-Help
+978-0735211292  Atomic Habits                  James Clear             2018  Self-Help         Available
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 8
+============================================
+   LIBRARY REPORT: Riverside Public
+============================================
+Total books in collection : 10
+Available                 : 9
+Checked out               : 0
+
+--- Collection by Type ---
+Print Books   : 6
+eBooks        : 1
+Audiobooks    : 2
+Reference     : 1
+
+--- Currently Checked Out ---
+  (none)
+============================================
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: 9
+ISBN of the book to remove: 978-0234568792
+Book 978-0234568792 was removed.
+
+[1] Display all books        [2] Add a book
+[3] Check out a book         [4] Return a book
+[5] Search by author         [6] Search by genre
+[7] Display available books  [8] Generate report
+[9] Remove a book            [q] Save and quit
+Choose an option: q
+Saved 9 book(s) to library.csv. Goodbye!
+PS C:\Users\MOPW\AppData\Local\Programs\Microsoft VS Code> 
